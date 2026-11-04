@@ -1,6 +1,14 @@
 #!/bin/bash
 set -e
 
+if [ ! -f /var/www/html/wp-includes/version.php ]; then
+    echo "Installing WordPress files..."
+
+    mkdir -p /var/www/html
+    cp -a /usr/src/wordpress/. /var/www/html/
+    chown -R www-data:www-data /var/www/html
+fi
+
 DB_PASS="$(cat /run/secrets/db_password)"
 
 if [ ! -f /var/www/html/wp-config.php ]; then
@@ -12,4 +20,4 @@ if [ ! -f /var/www/html/wp-config.php ]; then
     sed -i "s/localhost/mariadb/" /var/www/html/wp-config.php
 fi
 
-exec php-fpm8.4 -F
+exec php-fpm8.2 -F

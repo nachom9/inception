@@ -10,7 +10,7 @@ The infrastructure consists of three independent services:
 - WordPress with PHP-FPM
 - MariaDB
 
-Each service is built from a custom Dockerfile based on Debian Trixie.
+Each service is built from a custom Dockerfile based on Debian Bookworm.
 
 ## 2. Requirements
 
@@ -68,7 +68,6 @@ Current configuration:
 ```env
 DB_NAME=wordpress
 DB_USER=wpuser
-PORT=8000
 ```
 
 Database passwords are not stored in the environment file.
@@ -107,9 +106,9 @@ Each service has its own Dockerfile.
 
 | Service | Image | Base image |
 |---|---|---|
-| MariaDB | `mariadb:1.0` | Debian Trixie |
-| WordPress | `wordpress:1.0` | Debian Trixie |
-| NGINX | `nginx:1.0` | Debian Trixie |
+| MariaDB | `mariadb:1.0` | Debian Bookworm |
+| WordPress | `wordpress:1.0` | Debian Bookworm |
+| NGINX | `nginx:1.0` | Debian Bookworm |
 
 ### MariaDB
 

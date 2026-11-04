@@ -115,7 +115,8 @@ inception/
 ├── DEV_DOC.md
 ├── .gitignore
 ├── secrets/
-│   └── db_password.txt
+│   ├── db_password.txt
+│   └── wp_password.txt
 └── srcs/
     ├── .env
     ├── docker-compose.yaml
