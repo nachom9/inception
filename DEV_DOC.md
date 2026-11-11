@@ -43,7 +43,7 @@ inception/
 │   └── wp_password.txt
 └── srcs/
     ├── .env
-    ├── docker-compose.yaml
+    ├── docker-compose.yml
     └── requirements/
         ├── mariadb/
         │   ├── Dockerfile
@@ -97,7 +97,7 @@ This command builds the three custom images and starts the containers in detache
 Alternatively, use Docker Compose directly:
 
 ```bash
-docker compose -f srcs/docker-compose.yaml up -d --build
+docker compose -f srcs/docker-compose.yml up -d --build
 ```
 
 ## 6. Docker Images
@@ -195,19 +195,19 @@ The following Makefile commands are available:
 Check running containers:
 
 ```bash
-docker compose -f srcs/docker-compose.yaml ps
+docker compose -f srcs/docker-compose.yml ps
 ```
 
 Display logs:
 
 ```bash
-docker compose -f srcs/docker-compose.yaml logs
+docker compose -f srcs/docker-compose.yml logs
 ```
 
 Display images:
 
 ```bash
-docker compose -f srcs/docker-compose.yaml images
+docker compose -f srcs/docker-compose.yml images
 ```
 
 Inspect volumes:

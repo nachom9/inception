@@ -58,7 +58,7 @@ Stopping or recreating containers does not delete this data.
 Check that all containers are running:
 
 ```bash
-docker compose -f srcs/docker-compose.yaml ps
+docker compose -f srcs/docker-compose.yml ps
 ```
 
 If necessary, start the infrastructure:

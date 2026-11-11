@@ -119,7 +119,7 @@ inception/
 │   └── wp_password.txt
 └── srcs/
     ├── .env
-    ├── docker-compose.yaml
+    ├── docker-compose.yml
     └── requirements/
         ├── mariadb/
         │   ├── Dockerfile
